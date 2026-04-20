@@ -1,0 +1,15 @@
+{
+  "name": "student-registration-system",
+  "version": "1.0.0",
+  "description": "Student Registration with Excel Export",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "xlsx": "^0.18.5",
+    "nodemailer": "^6.9.7",
+    "cors": "^2.8.5"
+  }
+}
